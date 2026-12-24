@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <title>Webxtract Copy</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <div class="brand">
+      <img src="icons/icon48.png" alt="" width="24" height="24">
+      <strong>Webxtract Copy</strong>
+    </div>
+    <span id="model" class="model"></span>
+  </header>
+
+  <section id="meta" class="meta" hidden>
+    <div id="title" class="title"></div>
+    <div id="byline" class="byline"></div>
+    <div id="badges" class="badges"></div>
+  </section>
+
+  <div id="status" class="status">正在抽取当前页面…</div>
+
+  <section class="actions">
+    <button id="copy-markdown" class="primary" disabled>
+      <span>复制 Markdown</span><small id="count-markdown"></small>
+    </button>
+    <button id="copy-json" disabled>
+      <span>复制 JSON</span><small id="count-json"></small>
+    </button>
+    <button id="copy-text" disabled>
+      <span>复制 Text</span><small id="count-text"></small>
+    </button>
+  </section>
+
+  <label class="toggle">
+    <input type="checkbox" id="frontmatter" checked>
+    Markdown 带 frontmatter（标题 / 作者 / 日期 / 来源）
+  </label>
+
+  <textarea id="preview" readonly spellcheck="false"
+    placeholder="抽取结果预览会显示在这里，点上面任意按钮即复制对应格式。"></textarea>
+
+  <footer>
+    <span>全部本地抽取，页面内容不离开浏览器。</span>
+    <button id="reextract" class="link" type="button">重新抽取</button>
+  </footer>
+
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
