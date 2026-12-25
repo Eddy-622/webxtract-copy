@@ -66,7 +66,7 @@
 ```
 
 插件本体只有 `manifest.json` + `popup.html/css/js`（Manifest V3，无构建步骤），
-抽取能力全部来自打包在 `vendor/` 里的 webxtract v0.0.6 浏览器版 bundle，原样未改动。
+抽取能力全部来自打包在 `vendor/` 里的 webxtract v0.0.7 浏览器版 bundle，原样未改动。
 
 升级 webxtract：`npm pack webxtract@<版本>`，用包内 `dist/browser.js` 替换
 `vendor/webxtract.js` 并同步许可文件。注意它还在 0.0.x，API 可能有破坏性变更
